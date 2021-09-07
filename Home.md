@@ -17,4 +17,5 @@ The command to create a movie file from the images in a Tub is:
 - tub_path is the path of the folder containing the images  
 - out should contain the filename of the created movie  
 
-
+The command to run the model is:  
+`python manage.py drive --model <path to model>`
