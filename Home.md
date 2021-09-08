@@ -1,4 +1,4 @@
-Welcome to the Donkey Car tutorial!
+# Welcome to the Donkey Car tutorial!
 
 You can find more information about the DonkeyCar API [here](https://docs.donkeycar.com/utility/donkey/).
 
@@ -19,3 +19,7 @@ The command to create a movie file from the images in a Tub is:
 
 The command to run the model is:  
 `python manage.py drive --model <path to model>`
+
+# Introduction to Pandas
+
+10 minutes to pandas in this [10 min guide](https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html)
